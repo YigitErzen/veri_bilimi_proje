@@ -1,0 +1,12 @@
+# Veri Bilimi Donem Projesi - Bagimliliklar
+# Kurulum: pip install -r requirements.txt
+
+pandas==2.3.3
+numpy==2.2.6
+matplotlib==3.10.6
+seaborn==0.13.2
+scikit-learn==1.7.2
+
+# Notebook calistirmak icin
+jupyter==1.1.1
+notebook==7.4.7
