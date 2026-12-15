@@ -9,7 +9,7 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Isletim sistemi
+# Operating system
 .DS_Store
 Thumbs.db
 desktop.ini
